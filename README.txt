@@ -1,0 +1,1 @@
+Publish the contents of this folder using an HTTPS static host (for example Netlify Drop). Open the resulting URL in Safari, tap Share, Add to Home Screen, then Add. Load online once before trying offline. Progress is local to the browser/app; existing file-based saves may not transfer. Keyboard and touch controls are inherited from the prototype.
